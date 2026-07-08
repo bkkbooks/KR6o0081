@@ -1,0 +1,94 @@
+canonical_identifier: bkk:krp/KR6o0081/T/v1
+canonical_location: https://kanripo.org/bkk/KR6o0081/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6o0081_001-T.yaml, hash: 'sha256:5e30e810c455c8a054b084e13bc89774c14e60d9e09b0da269b165edda06be66'}
+  - {seq: 2, filename: KR6o0081_002-T.yaml, hash: 'sha256:306263e3328ea3bc23cc9b13e3137ca5b8d5c9862de10173ad31c36882a79ecc'}
+  - {seq: 3, filename: KR6o0081_003-T.yaml, hash: 'sha256:fdd894ba0d3cdcd73a1db71c250493984ace777a106f9cefaa40b04190b63bee'}
+  - {seq: 4, filename: KR6o0081_004-T.yaml, hash: 'sha256:cb36f5b892ea7a52ba3270b2d2e435f07158ccd9d8f6da497f7a2cc65f3ee959'}
+  - {seq: 5, filename: KR6o0081_005-T.yaml, hash: 'sha256:5f8b6c35dc271bf018d558923e65f7f4df7902f2f85316dd1578b388bdfffebb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0081_001-T.markers.yaml, hash: 'sha256:20bee25f2a00ed411967f1f5dfdb6e91b960ce4808161009b7559679004f2ed2'}
+  - {seq: 2, role: markers, filename: assets/KR6o0081_002-T.markers.yaml, hash: 'sha256:a02fb0b8f459d806f89dce1d8c19a0d80c3cefc1d015759f1f246734ff362c32'}
+  - {seq: 3, role: markers, filename: assets/KR6o0081_003-T.markers.yaml, hash: 'sha256:3c15bbd07329a24ca97123ee973ca45b4b7bea73eebce01247f8da556e499f3a'}
+  - {seq: 4, role: markers, filename: assets/KR6o0081_004-T.markers.yaml, hash: 'sha256:af0d59ea14aab4c6fc4c678f100ee0db62b65eccd09831b230a0c33bd192e703'}
+  - {seq: 5, role: markers, filename: assets/KR6o0081_005-T.markers.yaml, hash: 'sha256:18595eda04387407ed63c56ab3a280df45ec08b7685faee151eb62e470d4a997'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 488
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 17760
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 19092
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15605
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 21338
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6o0081_T_005-0157c14.h.5
+    span:
+    - body
+    - 0
+    - 21338
+  label: 大乘三論大義鈔卷第四
+  type: section
+  level: 2
+metadata:
+  title: 大乘三論大義鈔
+  identifiers:
+    krp: KR6o0081
+    canon: T
+    vol: '70'
+    'no': '2296'
+  tags:
+    kr-categories: KR6o
+  source:
+    repository: tls-texts
+    path: data/tls/KR6o0081.xml
+  edition:
+    short: T
+hash: sha256:aea6850b2080d40be94dce706dd525532124d17a206b82fa2d661ddec2ffc4d3
